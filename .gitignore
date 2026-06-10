@@ -1,0 +1,34 @@
+# Dependencies
+frontend/node_modules/
+
+# Build outputs
+frontend/build/
+backend/target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & env
+*.log
+.env
+.env.local
+.env.*.local
+
+# Java
+*.class
+*.jar
+!backend/pom.xml
+
+# Temp / local build helpers
+backend/cp.txt
+
+# Misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
